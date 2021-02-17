@@ -9,8 +9,9 @@ New players have the option of three beginner roles:
 
 Advanced Roles (in progress):
 * Rancher: Raises livestock, providing pasture and safety from predators and thieves.
-* Blacksmith: Crafts tools, weapons and mints coins.
+* Blacksmith: Produces tools, weapons and mints coins.
 * Trader: Buys and sells items utilizing additional inventory and shops
+* Herbalist: Produces natural medicines. Health bonus. 
 
 Extra Advanced Roles (proposed): 
 * Banker: Able to provide loans and produce deeds for area protection
