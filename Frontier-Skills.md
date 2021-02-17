@@ -1,15 +1,5 @@
 # Frontier Skills 
-The purpose of skills is to acquire skill points which unlock new player roles, abilities, and opportunities for more profitable trades.
-
-[Hunting/Trapping](https://github.com/mt-frontier/mt-frontier/wiki/Frontier-Skills-%28draft%29/_edit#huntingtrapping)
-Navigation
-Gardening
-Crafting
-Mining
-Cooking/smelting
-Milling
-Blacksmithing
-Trade
+Practing skills allows players to acquire skill points which unlock new player roles, abilities, and opportunities for more profitable trades.
 
 ## Navigation
 Set home for a waypoint refrence to a chosen place. May acquire compasses to unlock cardinal directions or additional waypoints and toggle on and off waypoints.
