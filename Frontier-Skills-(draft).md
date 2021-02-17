@@ -1,12 +1,5 @@
-Hunting/Trapping
-Navigation
-Gardening
-Crafting
-Mining
-Cooking/smelting
-Milling
-Blacksmithing
-Trade
+# Frontier Skills 
+The purpose of skills is to acquire skill points which unlock new player roles, abilities, and opportunities for more profitable trades.
 
 ## Hunting/Trapping
 Use guns (shotgun, revolver) and traps(not yet added) to kill game animals and competing predators providing products to sell or consume
