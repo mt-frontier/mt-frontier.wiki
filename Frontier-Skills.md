@@ -1,5 +1,5 @@
 # Frontier Skills 
-Practicing skills allows players to acquire skill points which unlock new player roles, abilities, and opportunities for more profitable trades.
+Practicing skills gives players skill points which unlock new player roles, abilities, and opportunities for more profitable trades.
 
 ## Foraging
 Gathering food and supplies from naturally occurring resources.
