@@ -1,6 +1,4 @@
-Player Roles
-
-Player Roles are chosen by the player at the beginning of new games and players are given opportunities to change/upgrade their roles as they become unlocked with skill points. Players receive bonus skill points for performing the skills and crafts of their role and may have limitations to perform other skills and crafts until unlocked through upgrades.
+Player Roles are chosen by the player at the beginning of new games and players are given opportunities to change/upgrade their roles as they are unlocked with skill points. Players receive bonus skill points for performing the skills and crafts of their role and may have limitations to perform other skills and crafts until unlocked through upgrades.
 
 New players have the option of three beginner roles:
 * Forager: Hunt and forage, craft bows and arrows to use or trade.  
