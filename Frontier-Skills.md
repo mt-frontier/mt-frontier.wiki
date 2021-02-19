@@ -1,11 +1,14 @@
 # Frontier Skills 
-Practing skills allows players to acquire skill points which unlock new player roles, abilities, and opportunities for more profitable trades.
+Practicing skills allows players to acquire skill points which unlock new player roles, abilities, and opportunities for more profitable trades.
 
-## Navigation
-Set home for a waypoint refrence to a chosen place. May acquire compasses to unlock cardinal directions or additional waypoints and toggle on and off waypoints.
+## Foraging
+Gathering food and supplies from naturally occurring resources.
+
+## Looting
+Gathering supplies from spawning buildings. May trigger angry NPCs or mobs.
 
 ## Trade
-Trade with players and NPCs and acquire additional inventory space and shops
+Trade with players and NPCs and acquire additional inventory space and shops.
 
 ## Crafting
 Table and handcrafts. Specialized crafting is often available via crafting stations and may require certain roles or skill point levels to use.
